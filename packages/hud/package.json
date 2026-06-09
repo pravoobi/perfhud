@@ -1,0 +1,23 @@
+{
+  "name": "@perfhud/hud",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./src/main.tsx",
+  "exports": {
+    ".": "./src/main.tsx"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@perfhud/shared": "0.0.1",
+    "@perfhud/storage": "0.0.1",
+    "@perfhud/transport": "0.0.1",
+    "preact": "^10.20.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}

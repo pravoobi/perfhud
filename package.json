@@ -1,0 +1,17 @@
+{
+  "name": "perfhud",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "dev": "pnpm --filter @perfhud/example-vite-react dev"
+  },
+  "workspaces": ["packages/*", "examples/*"],
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0",
+    "@types/node": "^20.0.0"
+  }
+}

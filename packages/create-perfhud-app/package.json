@@ -1,0 +1,24 @@
+{
+  "name": "create-perfhud-app",
+  "version": "0.0.1",
+  "description": "Scaffold a Vite + React app with PerfHUD pre-configured",
+  "type": "module",
+  "bin": {
+    "create-perfhud-app": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "template"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "perfhud",
+    "vite",
+    "react",
+    "performance",
+    "create"
+  ],
+  "license": "MIT"
+}

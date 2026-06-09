@@ -1,0 +1,8 @@
+packages:
+  - 'packages/*'
+  - 'examples/*'
+  - 'bench'
+onlyBuiltDependencies:
+  - esbuild
+allowBuilds:
+  esbuild: true
